@@ -17,7 +17,7 @@
 
 ![About Me: IT student at UIT, VNUHCM, graduating June 2027. Building backend APIs, full-stack applications and AI workflows. Interested in system design, backend architecture and distributed systems. Building AI-Harness, AI-native workflows and developer tooling. I enjoy teamwork and learning by building, and communicate comfortably in English.](https://github.com/user-attachments/assets/5bc0a51d-387e-446b-a6a6-6acd8cde6b66)
 
-![Experience: Full work experience timeline for AlphaSphere and HONEYNET](https://github.com/user-attachments/assets/76946238-fc1a-4e27-bcad-c19065015a56)
+![Experience: Full work experience timeline for OptiSigns and HONEYNET](https://github.com/user-attachments/assets/1b69481b-208e-4197-8f64-1cc1a97a6f09)
 
 ## ![My toolkit: 25 technologies orbiting one sun](https://github.com/user-attachments/assets/166c1cf7-4bd8-4493-90b2-56bee3c2c221)
 
